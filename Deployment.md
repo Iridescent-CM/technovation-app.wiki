@@ -1,5 +1,3 @@
-# Deployment
-
 This is intended to be an up-to-date reference for our deployment procedures.
 
 ## Quick reference
