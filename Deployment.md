@@ -13,7 +13,7 @@ A deployment typically follows this pattern:
 7. `heroku pg:backups capture DATABASE_URL -a technovation`
 8. `bundle exec rails release [major|minor|patch]`
 9. Wait for CI
-10. Do any final post-deployment config changes or actions
+10. Do any final post-deployment config changes or actions, and update Huboard
 
 ## Details
 
