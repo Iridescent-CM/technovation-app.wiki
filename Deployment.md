@@ -24,6 +24,8 @@ I like to sanity-check the deployment by comparing `production` against `qa` som
 
 ### Cleaning up local branches
 
+*Note*: having to do this is silly, and a good improvement would be figuring out how to get rid of this step.
+
 In GitHub, we try to delete branches when we're done with them. The `release` task does a `git push --all`, which can sometimes push branches that were deleted from GitHub but still live in your local environment. This is not a big problem, but it's a minor pain and I've taken to doing a dry-run and using the opportunity to clean up my local branches to more closely resemble GitHub. 
 
 However, **don't delete your local branches blindly**. If you have a work in progress, or a spike branch, or anything you want to keep, I think it's better to just let that get pushed up to GitHub.
