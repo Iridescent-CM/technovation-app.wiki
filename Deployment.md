@@ -4,7 +4,7 @@ This is intended to be an up-to-date reference for our deployment procedures.
 
 A deployment typically follows this pattern:
 
-1. Look at a diff, scan for correctness and extra steps needed
+1. Look at a diff (in most cases [this should do](https://github.com/Iridescent-CM/technovation-app/compare/production...qa), scan for correctness and extra steps needed
 2. Any pre-deployment config changes or actions
 3. `git checkout qa`
 4. `git pull`
