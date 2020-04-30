@@ -12,7 +12,7 @@ A deployment typically follows this pattern:
 6. Clean up branches you don't want pushed during the deployment, e.g. `git branch -D 123-my-feature`
 7. `heroku pg:backups capture DATABASE_URL -a technovation`
 8. `bundle exec rails release [major|minor|patch]`
-9. Wait for CI
+9. Wait for [CI](https://app.circleci.com/pipelines/github/Iridescent-CM/technovation-app)
 10. Do any final post-deployment config changes or actions
 11. Update Huboard
 
