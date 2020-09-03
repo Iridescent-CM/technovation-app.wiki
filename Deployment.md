@@ -8,27 +8,17 @@ A deployment typically follows this pattern:
 2. Any pre-deployment config changes or actions
 3. `git checkout qa`
 4. `git pull`
-5. `git push --dry-run --all`
-6. Clean up branches you don't want pushed during the deployment, e.g. `git branch -D 123-my-feature`
-7. `heroku pg:backups capture DATABASE_URL -a technovation`
-8. `bundle exec rails release [major|minor|patch]`
-9. Wait for [CI](https://app.circleci.com/pipelines/github/Iridescent-CM/technovation-app)
-10. Do any final post-deployment config changes or actions
-11. Update Huboard
+5. `heroku pg:backups capture DATABASE_URL -a technovation`
+6. `bundle exec rails release [major|minor|patch]`
+7. Wait for [CI](https://app.circleci.com/pipelines/github/Iridescent-CM/technovation-app)
+8. Do any final post-deployment config changes or actions
+9. Update Huboard
 
 ## Details
 
 ### Look at a diff
 
 I like to sanity-check the deployment by comparing `production` against `qa` somehow (in Github or git) and checking that diff against the tickets ready for deployment in Huboard. Look for things like config you need to add, config you can remove, scheduled jobs you need to set up, etc.
-
-### Cleaning up local branches
-
-*Note*: having to do this is silly, and a good improvement would be figuring out how to get rid of this step.
-
-In GitHub, we try to delete branches when we're done with them. The `release` task does a `git push --all`, which can sometimes push branches that were deleted from GitHub but still live in your local environment. This is not a big problem, but it's a minor pain and I've taken to doing a dry-run and using the opportunity to clean up my local branches to more closely resemble GitHub. 
-
-However, **don't delete your local branches blindly**. If you have a work in progress, or a spike branch, or anything you want to keep, I think it's better to just let that get pushed up to GitHub.
 
 ### Capture a backup
 
