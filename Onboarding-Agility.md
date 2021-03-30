@@ -37,8 +37,8 @@
     - Click "Heroku Postgres" add-on
     - Click "Durability" tab
     - Download a backup
-    - Run the following command to import the backup locally:
-      - For Technovation Girls:
+- Run the following command to import the backup locally:
+    - For Technovation Girls:
       - `pg_restore --verbose --clean --no-owner --host localhost --username postgres --dbname technovation-app_development ~/Downloads/yourbackupfile`
-      - For Technovation Families:
+    - For Technovation Families:
       - `pg_restore --verbose --clean --no-owner --host localhost --username postgres --dbname cm_local ~/Downloads/yourbackupfile`
