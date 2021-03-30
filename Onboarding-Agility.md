@@ -1,7 +1,7 @@
 ## Technovation Girls
 - Setup Technovation Girls app
     * GitHub repo: https://github.com/Iridescent-CM/technovation-app
-    * Get an `.env` file from someone on the team
+    * Get an env file from someone on the team (make sure to name/rename this to `.env`)
     * [Import staging data](https://github.com/Iridescent-CM/technovation-app/wiki/Onboarding---Agility/_edit#how-to-import-staging-data)
 - Staging URL: https://technovation-qa.herokuapp.com/
 - Production URL: https://my.technovationchallenge.org/
