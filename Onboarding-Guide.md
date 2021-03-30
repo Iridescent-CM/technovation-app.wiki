@@ -10,7 +10,7 @@
 - GitHub
 - Slack
 - Basecamp
-- HuBoard
+- ZenBoard
 - CircleCI
 
 ## Access
