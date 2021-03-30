@@ -18,7 +18,7 @@
 - Production URL: https://technovationchallenge.org
 
 ## Technovation Wordpress
-- Production: technovation.org
+- Production URL: https://technovation.org
 
 ## Setup Accounts & Get Access
 - Heroku
