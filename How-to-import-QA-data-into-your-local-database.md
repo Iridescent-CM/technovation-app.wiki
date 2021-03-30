@@ -1,0 +1,8 @@
+- Download a backup of QA data
+  - Log in to Heroku
+  - Click `technovation-qa`
+  - Click "Heroku Postgres" add-on
+  - Click "Durability" tab
+  - Download a backup (or create a new backup and download that one) 
+- Run the following command to import the backup locally:
+  - `pg_restore --verbose --clean --no-owner --host localhost --username postgres --dbname technovation-app_development ~/Downloads/yourbackupfile`
