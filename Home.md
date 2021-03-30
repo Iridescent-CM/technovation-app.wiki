@@ -1,2 +1,5 @@
 - [Onboarding Guide](https://github.com/Iridescent-CM/technovation-app/wiki/Onboarding-Guide)
+
+## How-tos
 - [Deployment Guide](https://github.com/Iridescent-CM/technovation-app/wiki/Deployment)
+- [How to import QA data into your local database](https://github.com/Iridescent-CM/technovation-app/wiki/How-to-import-QA-data-into-your-local-database)
