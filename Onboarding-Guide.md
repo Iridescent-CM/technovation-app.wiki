@@ -2,14 +2,14 @@
 - Setup Technovation Girls app
     * GitHub repo: https://github.com/Iridescent-CM/technovation-app
     * Get an env file from someone on the team (make sure this is named `.env`)
-    * [Import staging data](https://github.com/Iridescent-CM/technovation-app/wiki/Onboarding#how-to-import-stagingqa-data)
+    * [Import staging data](https://github.com/Iridescent-CM/technovation-app/wiki/Onboarding-Guide#how-to-import-stagingqa-data)
 - Staging URL: https://technovation-qa.herokuapp.com/
 - Production URL: https://my.technovationchallenge.org/
 
 ## Technovation Families
 - Setup Technovation Families app
     * GitHub repo: https://github.com/Iridescent-CM/curiosity-machine
-    * [Import staging data](https://github.com/Iridescent-CM/technovation-app/wiki/Onboarding#how-to-import-stagingqa-data)
+    * [Import staging data](https://github.com/Iridescent-CM/technovation-app/wiki/Onboarding-Guide#how-to-import-stagingqa-data)
 - Staging URL: https://curiositystaging.herokuapp.com/
 - Production URL: https://www.curiositymachine.org/
 
