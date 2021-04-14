@@ -17,8 +17,9 @@
 - Google
   - Update email account to default to `technovation.org`
 - 1Password
-* Invite from Kate Y
+  - Invite from Kate Y
 - Heroku
+  - Setup the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
 - GitHub
 - Slack
 - Basecamp
