@@ -3,3 +3,4 @@
 ## How-tos
 - [Deployment Guide](https://github.com/Iridescent-CM/technovation-app/wiki/Deployment-Guide)
 - [How to import QA data into your local database](https://github.com/Iridescent-CM/technovation-app/wiki/How-to-import-QA-data-into-your-local-database)
+- [How to rebase a branch with qa](https://github.com/Iridescent-CM/technovation-app/wiki/How-to-rebase-a-branch-with-qa)
