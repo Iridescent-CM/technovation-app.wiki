@@ -1,0 +1,23 @@
+1. Get the DocuSign `client_id` (this is in 1Password)
+2. Go to this URL (be sure to add the `client_id` to the URL):
+```
+https://account-d.docusign.com/oauth/auth?
+   response_type=code
+   &scope=signature%20extended
+   &client_id=CLIENT_ID_HERE
+   &redirect_uri=http://localhost
+```
+
+3. After authenticating with DocuSign, you will be redirected to a URL that looks like this:
+```
+http://localhost/?code=SOME_CODE_HERE
+```
+
+4. Copy the `code` from the URL and add it to the ENV named: `DOCUSIGN_AUTHORIZATION_CODE`
+ - **This `code` is only valid for two minutes**
+
+5. Open a new Rails console and run this code to get an access token:
+```
+Docusign::Authentication.new.access_token
+```
+
