@@ -20,4 +20,10 @@ http://localhost/?code=SOME_CODE_HERE
 ```
 Docusign::Authentication.new.access_token
 ```
+ - **This access token is only valid for 8 hours**
+
+6. Remove the value from: `DOCUSIGN_AUTHORIZATION_CODE`
+
+ - This will force the `Docusign::Authentication` service to use a refresh token to obtain a new access token
+ - If you have caching setup locally, the refresh token should be cached and should be used when obtaining a new access token
 
