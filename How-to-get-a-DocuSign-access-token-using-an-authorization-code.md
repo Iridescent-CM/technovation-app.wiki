@@ -14,7 +14,7 @@ http://localhost/?code=SOME_CODE_HERE
 ```
 
 4. Copy the `code` from the URL and add it to the ENV named: `DOCUSIGN_AUTHORIZATION_CODE`
- - **This `code` is only valid for two minutes**
+ - **This `code` is only valid for 2 minutes**
 
 5. Open a new Rails console and run this code to get an access token:
 ```
