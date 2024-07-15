@@ -25,4 +25,6 @@ After everything looks good and you're reading to deploy the hotfix:
        - Click the Deploy tab
        - Scroll down to Manual deploy
        - Manually deploy the hotfix branch
-    - If the hotfix didn't work and you need to undo it, deploy the master branch to Production using one of the methods above
+- Test the hotfix on Production
+   - If the hotfix worked, do any clean up (close PR, delete branches, etc.), notify relevant people
+   - If the hotfix didn't work and you need to undo it, deploy the `production` branch to Production using one of the methods above
