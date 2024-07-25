@@ -1,5 +1,5 @@
 1. Get the DocuSign `client_id` (this is in 1Password)
-2. Go to this URL (be sure to add the `client_id` to the URL):
+2. Go to this URL (be sure to add the `client_id` to the URL, this is the `DOCUSIGN_INTEGRATION_ID` ENV value):
 ```
 https://account-d.docusign.com/oauth/auth?
    response_type=code
