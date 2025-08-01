@@ -9,7 +9,7 @@ In Salesforce Classic:
 - Click "Setup" (in the upper navbar)
 - On the next page, under "Build":
   - Click "Create"
-  - Click "Apps
+  - Click "Apps"
 - On the next page, click "Technovation Girls Platform"
 - On the next page, click "Manage Consumer Details"
 - On the next page you'll see "Consumer Key" and "Consumer Secret"
